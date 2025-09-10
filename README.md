@@ -1,1 +1,1 @@
-# better-replica-nextjs
+# Better.com Replica — Next.js\n\nThis project replicates the layout and interactions of 4 Better.com pages: Home, About, Mortgage Calculator, and Start.\n\n## Run locally\n```bash\nnpm install\nnpm run dev\n```\n\nVisit http://localhost:3000.\n\nNot affiliated with Better.com — for learning purposes only.
